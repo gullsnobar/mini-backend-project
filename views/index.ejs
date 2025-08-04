@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Server Side Rendering using Node and EJS</title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap'); 
+  </style>
+  
+    
+</head>
+<body class="gradient-bg min-h-screen flex items-center justify-center text-white relative">
+     <div class="absolute top-8 left-8 z-50">
+  <a 
+    href="/read"
+    class="read-users-btn text-white font-semibold px-8 py-4 rounded-2xl transition-all duration-300 transform hover:scale-105 active:scale-95 text-lg shadow-lg"
+  >
+    📊 Read Users
+  </a>
+</div>
+
+<!-- Floating Background Shapes -->
+  <div class="floating-shapes">
+    <div class="shape"></div>
+    <div class="shape"></div>
+    <div class="shape"></div>
+    <div class="shape"></div>
+  </div>
+  
+  <!-- Main Form Container -->
+  <div class="w-full max-w-md glass-card p-8 rounded-3xl relative z-10 transform transition-all duration-300 hover:scale-105">
+    <div class="text-center mb-8">
+      <h2 class="text-3xl font-bold mb-2 title-glow bg-gradient-to-r from-white to-purple-200 bg-clip-text text-transparent">
+        Create Account
+      </h2>
+      <p class="text-white/70 text-sm">Join us today and get started</p>
+    </div>
+    
+    <form class="flex flex-col gap-8">
+      <div class="relative">
+        <input 
+          type="text"
+          placeholder="Enter your name"
+          class="w-full px-6 py-5 border border-white/20 rounded-2xl bg-white/10 backdrop-blur-sm outline-none focus:border-white/40 input-glow transition-all duration-300 placeholder-white/60 text-lg tracking-wide"
+        />
+      </div>
+      
+      <div class="relative">
+        <input 
+          type="email"
+          placeholder="Enter your email"
+          class="w-full px-6 py-5 border border-white/20 rounded-2xl bg-white/10 backdrop-blur-sm outline-none focus:border-white/40 input-glow transition-all duration-300 placeholder-white/60 text-lg tracking-wide"
+        />
+      </div>
+      
+      <div class="relative">
+        <input 
+          type="password"
+          placeholder="Enter your password"
+          class="w-full px-6 py-5 border border-white/20 rounded-2xl bg-white/10 backdrop-blur-sm outline-none focus:border-white/40 input-glow transition-all duration-300 placeholder-white/60 text-lg tracking-wide"
+        />
+      </div>
+      
+      <button
+        type="submit"
+        class="mt-6 btn-gradient text-white font-semibold py-5 rounded-2xl transition-all duration-300 transform active:scale-95 text-lg"
+      >
+        Create Account
+      </button>
+    </form>
+    
+    <div class="mt-8 flex flex-col items-center gap-4">
+      <p class="text-white/60 text-sm">
+        Already have an account?
+      </p>
+      <button
+      type="button"
+      class="px-8 py-3 border-2 border-white/30 rounded-2xl bg-transparent text-white font-medium hover:bg-white/10 hover:border-white/50 transition-all duration-300 transform hover:scale-105 active:scale-95"
+      >
+        Sign In
+      </button>
+    </div>
+  </div>
+</body>
+</html>
